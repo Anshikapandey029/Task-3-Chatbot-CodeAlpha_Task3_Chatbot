@@ -1,0 +1,23 @@
+# 3 :: while loop, conditionals,variables
+
+# data
+def chatbot():
+    data = {
+        "hello" : "Hi there.",
+        "how are you": "I'm fine, thanks.",
+        "bye": "Goodbye!"
+}
+
+    while True:
+        user_input = input("Enter a query: ").lower()
+
+    # conditionals
+
+        if user_input == "bye":
+           print(data["bye"])
+           break
+        elif user_input in data:
+           print(data[user_input])
+        else:
+           print("I did't get that.")
+chatbot()
